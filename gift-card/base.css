@@ -1,0 +1,68 @@
+:root {
+  --cream: #f5f8f7;
+  --ink: #0c2b29;
+  --gold: #b08d57;
+  --gold-dark: #7a5a26;
+  --serif: Didot, "Bodoni MT", "Bodoni 72", "Playfair Display", Georgia, serif;
+  --sans: "Avenir Next", "Century Gothic", "Segoe UI", sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  cursor: none;
+}
+
+#stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  transform-origin: 0 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--sans);
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  z-index: 0;
+}
+
+.scene.is-in { opacity: 1; }
+.scene.is-out { opacity: 0; }
+
+#ribbon {
+  position: absolute;
+  left: -410px;
+  top: -340px;
+  width: 1900px;
+  height: 2600px;
+  z-index: 90;
+  pointer-events: none;
+  background: linear-gradient(105deg, #0b4f4a 0%, #0f766e 45%, #cfe3df 100%);
+  transform: translate(-2300px, 2800px) rotate(-18deg);
+  transform-origin: center;
+}
+
+#progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 6px;
+  z-index: 100;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
