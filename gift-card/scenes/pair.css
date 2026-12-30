@@ -1,0 +1,29 @@
+.s-pair { background: var(--wine); color: var(--cream); text-align: center; text-shadow: 0 3px 16px rgba(0,0,0,.8); }
+.s-pair .copy { position: absolute; inset: 0; }
+.s-pair .eyebrow, .s-pair .lead, .s-pair .who, .s-pair .book, .s-pair .dates, .s-pair .combine { position: absolute; left: 64px; width: 952px; }
+.s-pair .line { display: block; white-space: nowrap; }
+.s-pair .word-mask { display: inline-block; overflow: hidden; padding: .12em; margin: -.12em; vertical-align: top; }
+.s-pair .word { display: inline-block; }
+.s-pair .eyebrow { top: 300px; font: 600 46px/1.2 var(--sans); letter-spacing: .3em; text-transform: uppercase; color: var(--gold-hi); }
+.s-pair .lead { top: 384px; font: 400 118px/1.08 var(--serif); }
+.s-pair .save { position: absolute; top: 672px; left: 0; width: 1080px; }
+.s-pair .both { font: italic 400 92px/1.1 var(--serif); color: var(--gold-hi); }
+.s-pair .ten {
+  display: inline-block;
+  padding: 0 16px;
+  font: 400 400px/1 var(--money);
+  font-variant-numeric: lining-nums;
+  color: transparent;
+  background: var(--metal);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: none;
+}
+.s-pair .who { top: 1192px; font: 400 54px/1.22 var(--serif); }
+.s-pair .book { top: 1336px; font: italic 400 60px/1.2 var(--serif); color: var(--gold-hi); }
+.s-pair .dates { top: 1416px; font: 400 68px/1.2 var(--money); font-variant-numeric: lining-nums; }
+.s-pair .combine { top: 1516px; font: 500 44px/1.3 var(--sans); }
+.s-pair .logo { position: absolute; top: 1668px; left: 340px; width: 400px; height: 170px; }
+.s-pair .logo img { width: 100%; height: 100%; object-fit: contain; }
+.s-pair .petal { position: absolute; top: 0; width: 46px; height: 38px; border-radius: 80% 10% 70% 40%; background: linear-gradient(135deg, #d8203c, #6d0716); box-shadow: 0 6px 12px rgba(0,0,0,.5); }
