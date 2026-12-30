@@ -36,7 +36,7 @@
 .s-close .logo img {
   width: 440px;
   height: auto;
-  filter: brightness(0) invert(.21) sepia(.55) saturate(4.5) hue-rotate(129deg) brightness(.6);
+  filter: drop-shadow(0 1px 1px rgba(62,38,6,.7)) drop-shadow(0 0 14px rgba(255,252,244,.95)) drop-shadow(0 0 34px rgba(255,252,244,.8));
 }
 
 .s-close .headline,

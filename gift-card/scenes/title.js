@@ -59,7 +59,7 @@
     id: 'title',
     seconds: 9,
     html: '<div class="background"><img src="assets/bg_marble.jpg" alt=""></div>' +
-      '<div class="logo"><img src="assets/deluxe_logo_dark.png" alt="Deluxe Nail Spa"></div>' +
+      '<div class="logo"><img src="assets/deluxe_logo_gold.png" alt="Deluxe Nail Spa"></div>' +
       '<p class="eyebrow outgoing" aria-label="Holiday Gift Card Event"><span aria-hidden="true">' +
         letters('Holiday Gift Card Event') + '</span></p>' +
       '<h1 class="hero outgoing" aria-label="Give the Gift of Beauty"><span aria-hidden="true">' +

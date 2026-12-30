@@ -69,7 +69,7 @@
     seconds: 11,
     html: '<div class="background" aria-hidden="true"><img alt=""></div>' +
       '<div class="copy">' +
-        '<div class="logo"><img data-src="assets/deluxe_logo_dark.png" alt="Deluxe Nail Spa" width="440" height="184"></div>' +
+        '<div class="logo"><img data-src="assets/deluxe_logo_gold.png" alt="Deluxe Nail Spa" width="440" height="184"></div>' +
         '<h1 class="headline" aria-label="Ask us at the front desk">' +
           '<span class="headline-line">' + words('Ask us at the', true) + '</span>' +
           '<span class="headline-line">' + words('front desk', true) + '</span>' +
